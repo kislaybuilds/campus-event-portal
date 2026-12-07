@@ -113,23 +113,10 @@ Open [http://localhost:8000](http://localhost:8000) in your browser.
 
 ---
 
-## 🌐 6. How to Deploy Online (GitHub Pages in 2 Minutes)
-
-1. Create a new repository on your GitHub account named `campus-event-portal`.
-2. Push this project code to GitHub:
-   ```bash
-   git remote add origin https://github.com/<your-username>/campus-event-portal.git
-   git branch -M main
-   git push -u origin main
-   ```
-3. On GitHub, navigate to **Settings** > **Pages** (in the left sidebar).
-4. Under **Build and deployment** > **Branch**, select `main` branch and `/ (root)` folder, then click **Save**.
-5. Wait 30 seconds. Your live URL will be active at:
-   `https://<your-username>.github.io/campus-event-portal/`
 
 ---
 
-## 👥 7. Team Contribution Breakdown (For Viva & Evaluation)
+## 👥 6. Team Contribution Breakdown (For Viva & Evaluation)
 
 | Member | Assigned Role | Key Modules Implemented |
 |---|---|---|
@@ -139,7 +126,7 @@ Open [http://localhost:8000](http://localhost:8000) in your browser.
 
 ---
 
-## 📄 8. Submission Verification Checklist
+## 📄 7. Submission Verification Checklist
 
 - [x] All 7 functional requirements of Problem Statement 7 implemented.
 - [x] Responsive layout tested on desktop, tablet, and mobile screen sizes.
