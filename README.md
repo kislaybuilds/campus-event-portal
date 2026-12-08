@@ -120,9 +120,9 @@ Open [http://localhost:8000](http://localhost:8000) in your browser.
 
 | Member | Assigned Role | Key Modules Implemented |
 |---|---|---|
-| **Member 1** | Frontend Architect & UI/UX | Responsive CSS system, navigation, event cards grid, hero section, and `@media print` ticket pass styling. |
+| **Kislay Nayan (12605918)** | Frontend Architect & UI/UX | Responsive CSS system, navigation, event cards grid, hero section, and `@media print` ticket pass styling. |
 | **Member 2** | JavaScript Core & State Engine | `storage.js` LocalStorage CRUD, atomic over-registration check, duplicate prevention, and search/filter logic. |
-| **Kashid(12601064)** | Admin Dashboard & Ticket Generator | Organizer analytics, attendee roster modal, CSV export utility, and deterministic SVG QR generator. |
+| **Kashid (12601064)** | Admin Dashboard & Ticket Generator | Organizer analytics, attendee roster modal, CSV export utility, and deterministic SVG QR generator. |
 
 ---
 
