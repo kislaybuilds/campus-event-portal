@@ -22,7 +22,7 @@ The **Campus Event Management & Registration Portal** solves this by providing a
 ## 🚀 2. Live Demo & Repository Structure
 
 - **GitHub Repository:** `https://github.com/<your-username>/campus-event-portal`
-- **Live Deployed URL:** `https://<your-username>.github.io/campus-event-portal/`
+- **Live Deployed URL:** `https://kislaybuilds.github.io/campus-event-portal/`
 
 ### File Structure:
 ```text
@@ -36,9 +36,6 @@ campus-event-portal/
 │   ├── ticket.js                # SVG QR code generator & printable perforated E-Ticket pass
 │   ├── admin.js                 # Organizer console, analytics KPIs, CSV export, event CRUD
 │   └── app.js                   # Application coordinator, filters, search, modals & toasts
-├── CA1_Project_Submission_Sheet.xlsx # Pre-formatted Excel submission file required for UMS
-├── VIVA_GUIDE.md                # Complete Viva questions, technical explanations & member scripts
-├── VIDEO_PRESENTATION_SCRIPT.md # 3-5 minute video presentation script with speaker roles
 └── README.md                    # Comprehensive project documentation
 ```
 
@@ -122,7 +119,7 @@ Open [http://localhost:8000](http://localhost:8000) in your browser.
 |---|---|---|
 | **Kislay Nayan (12605918)** | Frontend Architect & UI/UX | Responsive CSS system, navigation, event cards grid, hero section, and `@media print` ticket pass styling. |
 | **Nikhil Yadav (12603908)** | JavaScript Core & State Engine | `storage.js` LocalStorage CRUD, atomic over-registration check, duplicate prevention, and search/filter logic. |
-| **Kashid (12601064)** | Admin Dashboard & Ticket Generator | Organizer analytics, attendee roster modal, CSV export utility, and deterministic SVG QR generator. |
+| **Kashid Rahman (12601064)** | Admin Dashboard & Ticket Generator | Organizer analytics, attendee roster modal, CSV export utility, and deterministic SVG QR generator. |
 
 ---
 
@@ -133,6 +130,3 @@ Open [http://localhost:8000](http://localhost:8000) in your browser.
 - [x] LocalStorage persistence verified across page reloads.
 - [x] Over-registration locking verified (test event `evt-002` HackSprint shows Housefull).
 - [x] Printable E-Ticket verified via Print Preview.
-- [x] Excel submission template generated (`CA1_Project_Submission_Sheet.xlsx`).
-- [x] Viva preparation guide completed (`VIVA_GUIDE.md`).
-- [x] Video presentation script prepared (`VIDEO_PRESENTATION_SCRIPT.md`).
